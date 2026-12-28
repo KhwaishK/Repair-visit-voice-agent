@@ -71,7 +71,7 @@ db.cases.find({ sent_to_human: true }).sort({ _id: -1 })
 - [Test case results](results.md)
 - [Integration design](docs/integration.md)
 - [Training samples (JSONL)](data/samples.jsonl)
-- LangSmith traces: [successful](ADD_LINK) | [failed](ADD_LINK)
+- LangSmith traces: [successful](https://aws.smith.langchain.com/public/3beb823f-61c9-4d79-9b2a-bbf881b0d6d3/r/01a2bcf7-c9a5-750e-aeb7-744e37f63bee?start_time=2026-12-28T14%3A04%3A45.346421Z) | [failed](https://aws.smith.langchain.com/public/8420b5b6-897a-4fe2-8c35-d681b324bee6/r/01a2bcfd-90a6-73d8-bcc6-269bfc4bbd91?start_time=2026-12-28T14%3A11%3A03.966269Z)
 
 ## Limitations
 - Calls are simulated; no telephony or speech service is connected.
