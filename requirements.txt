@@ -1,0 +1,9 @@
+langgraph
+langchain
+langchain-groq
+langchain-huggingface
+sentence-transformers
+pydantic
+python-dotenv
+psycopg[binary]
+pymongo
